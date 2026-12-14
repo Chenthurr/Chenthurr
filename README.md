@@ -32,7 +32,7 @@ API / APPLICATION
 REAL-WORLD IMPACT
 ```
 
-------
+---
 
 ## ⚡ WHAT I WORK ON
 
@@ -75,20 +75,16 @@ REAL-WORLD IMPACT
 
 ## 🚀 SELECTED PROJECTS
 
-### 👁️ Real-Time Computer Vision Queue Management
-YOLOv8 + OpenCV + FastAPI for real-time detection, tracking, ROI logic, and queue counting.
-
-### 🏦 Loan Approval Prediction
-ML pipeline using SQL, feature engineering, cross-validation, and model tuning for loan classification.
-
-### 📊 Sales Dashboard
-Interactive business analytics dashboard for tracking sales performance, trends, KPIs, and actionable insights.
-
-### 🐞 PyDebugger
-Python CLI debugging utility for error detection, logging, and script analysis.
-
-### 💼 AI Venture Analyst
-AI-powered startup investment analysis platform using FastAPI, Next.js, retrieval-grounded analysis, financial metrics, and multi-method valuation.
+| Project | What it demonstrates |
+|---|---|
+| [AI Venture Analyst](https://github.com/Chenthurr/ai-venture-analyst) | Full-stack startup analysis, document RAG, cited AI reports, financial metrics and valuation |
+| [HEFIN](https://github.com/Chenthurr/HEFIN) | Evidence-grounded assistant, specialist routing, RAG and document workflows |
+| [Queue Analysis System](https://github.com/Chenthurr/Queue_Analysis_System) | YOLOv8 detection, OpenCV tracking, ROI-based queue counting and FastAPI |
+| [PyDebugger](https://github.com/Chenthurr/pydebugger) | Python CLI, traceback parsing, error classification and SQLite history |
+| [Sales Dashboard](https://github.com/Chenthurr/sales-dashboard) | Streamlit, Pandas, Plotly and interactive business analytics |
+| [Loan Approval Prediction](https://github.com/Chenthurr/loan-approval-prediction) | Scikit-learn pipelines, feature engineering and model evaluation on synthetic data |
+| [Redis Student Management](https://github.com/Chenthurr/redis-student-management) | FastAPI CRUD, MySQL persistence and Redis caching |
+| [Portfolio](https://github.com/Chenthurr/portfolio) | React, Vite and responsive portfolio development |
 
 ---
 
