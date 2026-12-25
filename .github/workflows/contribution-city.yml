@@ -6,12 +6,32 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run contribution generator tests
+        run: python -m unittest discover -s tests -v
+      - name: Compile generator scripts
+        run: python -m compileall -q scripts tests
+
   generate:
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -27,7 +47,7 @@ jobs:
             -H "Authorization: bearer $GH_TOKEN" \
             -H "Content-Type: application/json" \
             --data-binary @- > contributions.json <<EOF
-          {"query":"query { user(login: \"Chenthurr\") { contributionsCollection(from: \"${START_DATE}T00:00:00Z\", to: \"${END_DATE}T23:59:59Z\") { contributionCalendar { weeks { contributionDays { date contributionCount } } } } } }"}
+          {"query":"query { user(login: \\"Chenthurr\\") { contributionsCollection(from: \\"${START_DATE}T00:00:00Z\\", to: \\"${END_DATE}T23:59:59Z\\") { contributionCalendar { weeks { contributionDays { date contributionCount } } } } } }"}
           EOF
 
       - name: Generate city
